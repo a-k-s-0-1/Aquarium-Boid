@@ -1,0 +1,6 @@
+{
+  "name": "Aquarium Boids",
+  "description": "A tranquil simulation of schooling fish using the classic boids algorithm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
